@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // 1. Check if number is divisible by 3 [cite: 6]
+      let num1 = Number(prompt("Q1: Enter a number:"));
+      if (num1 % 3 === 0) {
+        console.log("Number is divisible by 3");
+      } else {
+        console.log("Number is not divisible by 3");
+      }
+
+      // 2. Check Even or Odd [cite: 8, 9, 11]
+      let num2 = Number(prompt("Q2: Enter a number to check Even/Odd:"));
+      if (num2 % 2 === 0) {
+        console.log("The input is an even number");
+      } else {
+        console.log("The input is an odd number");
+      }
+
+      // 3. Age condition [cite: 10, 12, 13]
+      let age = Number(prompt("Q3: Enter age:"));
+      if (age > 18) {
+        console.log("Old enough");
+      } else {
+        console.log("Too young");
+      }
+
+      // 4. Special name greeting [cite: 14, 15]
+      let myName = "Gemini"; // Replace with your name
+      let inputName = prompt("Q4: Enter your name:");
+      if (inputName === myName) {
+        console.log("Hello " + myName + "! That's a great name.");
+      }
+
+      // 5. Divisibility by 3 using Switch Case [cite: 16, 17]
+      let num3 = Number(prompt("Q5: Enter a number for Switch check:"));
+      switch (num3 % 3) {
+        case 0:
+          console.log("Number is divisible by 3");
+          break;
+        default:
+          console.log("Number is not divisible by 3");
+      }
+
+      // 6. Check character type (ASCII) [cite: 18, 19]
+      let char = prompt("Q6: Enter a character (number or string):");
+      let code = char.charCodeAt(0);
+      if (code >= 48 && code <= 57) {
+        console.log("The input is a number");
+      } else if (code >= 65 && code <= 90) {
+        console.log("The input is an uppercase letter");
+      } else if (code >= 97 && code <= 122) {
+        console.log("The input is a lowercase letter");
+      }
+
+      // 7. Calculator using Switch Case [cite: 22, 23]
+      let n1 = Number(prompt("Q7: Enter first number:"));
+      let n2 = Number(prompt("Q7: Enter second number:"));
+      let op = prompt("Q7: Enter operator (+, -, *, /, %):");
+      switch (op) {
+        case "+":
+          console.log(n1 + n2);
+          break;
+        case "-":
+          console.log(n1 - n2);
+          break;
+        case "*":
+          console.log(n1 * n2);
+          break;
+        case "/":
+          console.log(n1 / n2);
+          break;
+        case "%":
+          console.log(n1 % n2);
+          break;
+        default:
+          console.log("Invalid operator");
+      }
+
+      // 8. 24-hour clock greeting [cite: 24, 25, 26, 28, 32, 36, 39]
+      let time = Number(prompt("Q8: Enter time in 24hr format (e.g., 1900):"));
+      if (time >= 0 && time < 1200) {
+        console.log("Good morning!");
+      } else if (time >= 1200 && time < 1700) {
+        console.log("Good afternoon!");
+      } else if (time >= 1700 && time < 2100) {
+        console.log("Good evening!");
+      } else if (time >= 2100 && time <= 2359) {
+        console.log("Good night!");
+      }
+
+      // 9. Leap Year check [cite: 46, 47]
+      let year = Number(prompt("Q9: Enter year (YYYY):"));
+      if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+        console.log(year + " is a leap year");
+      } else {
+        console.log(year + " is not a leap year");
+      }
+
+      // 10. Password Validation [cite: 48, 50, 51, 52, 54, 55, 56]
+      let correctPass = "secure123";
+      let userPass = prompt("Q10: Enter password:");
+      if (!userPass) {
+        console.log("Please enter your password");
+      } else if (userPass === correctPass) {
+        console.log(
+          "Correct! The password you entered matches the original password"
+        );
+      } else {
+        console.log("Incorrect password");
+      }
+
+      // 11. Add else to existing script [cite: 58, 59, 60, 61, 62]
+      var firstName = "Ali";
+      if (firstName === "Fahad") {
+        document.write("Hello Fahad!");
+      } else {
+        document.write("You are not Fahad");
+      }
+
+      // 12. Fix the if/else logic [cite: 64, 65, 66, 67, 68, 69, 70, 71]
+      var greeting;
+      var hour = 13;
+      if (hour < 18) {
+        greeting = "Good day";
+      } else {
+        greeting = "Good evening";
+      }
+      console.log("Q12 Fixed greeting: " + greeting);
+
+      // 13. Compare two integers [cite: 74, 75]
+      let int1 = Number(prompt("Q13: Enter first integer:"));
+      let int2 = Number(prompt("Q13: Enter second integer:"));
+      if (int1 > int2) {
+        console.log("Larger is: " + int1);
+      } else if (int2 > int1) {
+        console.log("Larger is: " + int2);
+      } else {
+        console.log("Both integers are equal");
+      }
+
+      // 14. Positive, Negative, or Zero [cite: 76]
+      let checkNum = Number(prompt("Q14: Enter a number:"));
+      if (checkNum > 0) {
+        console.log("Number is positive");
+      } else if (checkNum < 0) {
+        console.log("Number is negative");
+      } else {
+        console.log("Number is zero");
+      }
+
+      // 15. Meal schedule [cite: 77, 78, 79, 80, 81]
+      let hr = Number(prompt("Q15: Enter current hour (0-23):"));
+      if (hr >= 6 && hr <= 9) {
+        console.log("Breakfast is served.");
+      } else if (hr >= 11 && hr <= 13) {
+        console.log("Time for lunch.");
+      } else if (hr >= 17 && hr <= 20) {
+        console.log("It's dinner time.");
+      } else {
+        console.log("Sorry, you'll have to wait, or go get a snack.");
+      }
+
+      // 16. Variable type check [cite: 82]
+      let mysteryVar = "Hello World";
+      console.log("Q16 Type: " + typeof mysteryVar);
+
+      // 17. Vowel check [cite: 83]
+      let charVowel = prompt("Q17: Enter a single character:").toLowerCase();
+      if (
+        charVowel === "a" ||
+        charVowel === "e" ||
+        charVowel === "i" ||
+        charVowel === "o" ||
+        charVowel === "u"
+      ) {
+        console.log(true);
+      } else {
+        console.log(false);
+      }
+
+      // 18. Comparison operator check [cite: 84, 85]
+      console.log("Q18: 10 is NOT equal to 8: " + (10 != 8));
+
+      // 19. Rewrite Month logic with Switch [cite: 86, 87, 90, 131, 132]
+      let month = Number(prompt("Q19: Enter month number (1-12):"));
+      switch (month) {
+        case 1:
+          alert("January");
+          break;
+        case 2:
+          alert("February");
+          break;
+        case 3:
+          alert("March");
+          break;
+        case 4:
+          alert("April");
+          break;
+        case 5:
+          alert("May");
+          break;
+        case 6:
+          alert("June");
+          break;
+        case 7:
+          alert("July");
+          break;
+        case 8:
+          alert("August");
+          break;
+        case 9:
+          alert("September");
+          break;
+        case 10:
+          alert("October");
+          break;
+        case 11:
+          alert("November");
+          break;
+        case 12:
+          alert("December");
+          break;
+        default:
+          alert("Invalid month");
+      }
+
+      // 20. Ternary operator for voteable status [cite: 135, 137, 138]
+      let userAge = Number(prompt("Q20: Enter age for voting check:"));
+      let voteable = userAge < 18 ? "Too young" : "Old enough";
+      console.log(voteable);
+    </script>
+  </body>
+</html>
